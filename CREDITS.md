@@ -1,6 +1,6 @@
 # 이미지 출처 및 라이선스 (Image Attribution)
 
-이 공개 저장소(`KakaoTalkTheme-RESCENE-BamBamBam`, `v1.0.0`)는 Wikimedia Commons에 공개된 리센느(RESCENE) CC BY 및 퍼블릭 도메인 원본 8종을 사용했습니다. 모든 인물 사진에는 생성형 AI를 사용하지 않았으며, 자르기·얼굴 중심 배치·해상도 변환(`@2x`/`@3x`, `xhdpi`/`xxhdpi`)·어두운 달빛 가독성 그라데이션 스크림과 기하학적 도형(초승달·별·테두리·하단 탭 아이콘·말풍선)만 적용했습니다. 팬 제작 비공식 테마입니다.
+이 공개 저장소(`KakaoTalkTheme-RESCENE-BamBamBam`, `v1.1.0`)는 Wikimedia Commons에 공개된 리센느(RESCENE) CC BY 및 퍼블릭 도메인 원본 8종을 사용했습니다. 모든 인물 사진에는 생성형 AI를 사용하지 않았으며, 자르기·얼굴 중심 배치·해상도 변환(`@2x`/`@3x`, `xhdpi`/`xxhdpi`)·어두운 달빛 가독성 그라데이션 스크림과 기하학적 도형(초승달·별·테두리·하단 탭 아이콘·말풍선)만 적용했습니다. 팬 제작 비공식 테마입니다.
 
 ## 1. File:RESCENE Woni 261103.jpg
 - 저작자: Runtorescene
