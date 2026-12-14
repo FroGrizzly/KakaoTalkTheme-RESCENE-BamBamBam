@@ -1,13 +1,13 @@
 # KakaoTalk Theme Validation Report
 
 - **대상**: `RESCENE 밤밤밤 (BamBamBam)` (`studio-project`)
-- **검사 시각**: 2026-12-14T06:37:21.594Z
+- **검사 시각**: 2026-12-14T08:41:11.659Z
 - **결과 요약**: 오류 0건 / 경고 0건 / 안내 3건 / 통과 31건
 
 ## 메타데이터
 - 이름: RESCENE 밤밤밤 (BamBamBam)
 - ID: `com.kakao.talk.theme.rescenebambambam`
-- 버전: 1.2.0
+- 버전: 1.3.0
 - 제작자: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 진단 상세

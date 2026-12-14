@@ -1,6 +1,6 @@
 # 이미지 출처 및 라이선스 (Image Attribution)
 
-이 공개 저장소(`KakaoTalkTheme-RESCENE-BamBamBam`, `v1.2.0`)는 Wikimedia Commons에 공개된 리센느(RESCENE) CC BY 및 퍼블릭 도메인 원본 8종과, 제작자(우주개구리센느) 본인의 팬 제작 그림자극 영상 [「밤밤밤 The 그림자 인형극 편」](https://www.youtube.com/watch?v=aZ-_PkgxVLQ) 무글자 프레임 3종을 사용했습니다. 모든 실제 인물 사진에는 생성형 AI를 사용하지 않았으며, 자르기·얼굴 중심 배치·해상도 변환(`@2x`/`@3x`, `xhdpi`/`xxhdpi`)·어두운 한지 가독성 그라데이션 스크림과 기하학적 도형(스캘럽 극장 막·등롱·먹선 아치·하단 탭 아이콘·말풍선)만 적용했습니다. 팬 제작 비공식 테마입니다.
+이 공개 저장소(`KakaoTalkTheme-RESCENE-BamBamBam`, `v1.3.0`)는 Wikimedia Commons에 공개된 리센느(RESCENE) CC BY 및 퍼블릭 도메인 원본 8종과, 제작자(우주개구리센느) 본인의 팬 제작 그림자극 영상 [「밤밤밤 The 그림자 인형극 편」](https://www.youtube.com/watch?v=aZ-_PkgxVLQ) 무글자 프레임 3종을 사용했습니다. 모든 실제 인물 사진에는 생성형 AI를 사용하지 않았으며, 자르기·얼굴 중심 배치·해상도 변환(`@2x`/`@3x`, `xhdpi`/`xxhdpi`)·어두운 한지 가독성 그라데이션 스크림과 기하학적 도형(스캘럽 극장 막·등롱·먹선 아치·하단 탭 아이콘·말풍선)만 적용했습니다. 팬 제작 비공식 테마입니다.
 
 ## A. 그림자 인형극 배경 원본 (제작자 본인 영상)
 - 출처: 우주개구리센느 [「밤밤밤 The 그림자 인형극 편」](https://www.youtube.com/watch?v=aZ-_PkgxVLQ) (1920×1080)
@@ -65,3 +65,6 @@
 - 원본 페이지: https://commons.wikimedia.org/wiki/File:Logo_of_RESCENE.jpg
 - 원본 해상도: 800×800px
 - 사용 슬롯: 테마 아이콘 (`themeIcon`), Android 시작 화면 상단 로고 (`splashImage`)
+
+## C. 기하학적 UI 장식 색감 참조
+- KBS 2TV 《남주의 첫날밤을 가져버렸다》 오프닝 시퀀스([4yMyOtk2Ssk](https://www.youtube.com/watch?v=4yMyOtk2Ssk))의 청사초롱(홍·청 비단 및 중앙 황금 촛불), 한옥 격자 창살, 황금 촛불 빛무리 색감을 참고해 기하학적 도형으로 직접 구성했습니다(드라마 오프닝 영상 프레임 자체는 포함하지 않았습니다).
