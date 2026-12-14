@@ -1,7 +1,7 @@
 # RESCENE 밤밤밤 (BamBamBam) (Android KakaoTalk Theme)
 
 - Package ID: `com.kakao.talk.theme.rescenebambambam`
-- Version: `2.0.0` (versionCode `200`)
+- Version: `3.0.0` (versionCode `300`)
 - Author: FroGrizzly (KakaoTalk Theme Studio)
 
 ## 빌드 방법
