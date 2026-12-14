@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "RESCENE 밤밤밤 (BamBamBam)",
+  "summary": "리센느(RESCENE)의 〈밤밤밤 (BamBamBam)〉 밤하늘·금빛 등불(#FFD49A)·주홍 낙관 포인트를 담은 다크 카카오톡 테마입니다. 다섯 멤버의 밤무대 사진과 초승달·등불 UI를 결합했습니다.",
+  "tags": [
+    "RESCENE",
+    "리센느",
+    "밤밤밤",
+    "BamBamBam",
+    "원이",
+    "리브",
+    "미나미",
+    "메이",
+    "제나",
+    "다크"
+  ],
+  "kthemePath": "ios/rescene-bambambam.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "profile": "previews/default-profile.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
